@@ -1,0 +1,12 @@
+# Keep user research, licensed catalogs, run logs and credentials out of the repository.
+/data/*
+!/data/README.md
+/runs/*
+!/runs/README.md
+/inputs/
+/.env*
+/.codex/config.local.toml
+/opencode.local.json*
+__pycache__/
+*.py[cod]
+.venv/
