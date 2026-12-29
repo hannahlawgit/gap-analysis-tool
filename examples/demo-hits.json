@@ -1,0 +1,14 @@
+[
+  {
+    "candidate_id": "DEMO-01",
+    "table": "A-foreign",
+    "page": "1",
+    "row": "1",
+    "grade": "DEMO",
+    "journal": "Fictional Research Journal",
+    "catalog_id": "0000-0000",
+    "article_title": "Synthetic fixture",
+    "article_source": "fixture:article",
+    "journal_source": "fixture:journal"
+  }
+]

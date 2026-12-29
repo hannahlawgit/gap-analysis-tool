@@ -1,0 +1,3 @@
+source	section	page	row	discipline	title	catalog_id	grade	kind
+A	foreign	1	1	Demo	Fictional Research Journal	0000-0000	DEMO	journal
+A	foreign	1	2	Demo	Fictional Journal Family	/	DEMO	family
